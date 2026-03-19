@@ -82,20 +82,6 @@ Each QPSK symbol carries 2 bits, mapped with Gray coding to minimize bit error r
 
 ---
 
-## Running the RTL Simulation
-
-```bash
-# Using VCS
-vcs *.v -o simv
-./simv
-
-# Using ModelSim
-vlog *.v
-vsim -c tb_top -do "run -all"
-```
-
----
-
 ## FPGA Implementation
 
 1. Open the project in Xilinx Vivado
